@@ -1,3 +1,17 @@
+Changes from Version 0.60-2 to 0.60-10 [30-Dec-2025]
+
+* Forked project to support R >= 4.0 on Windows and Linux
+
+* Replaced deprecated memory management functions (Calloc, Free, Realloc) with R API equivalents (R_Calloc, R_Free, R_Realloc)
+
+* Fixed error() function calls to use proper format specifiers in C source
+
+* Updated Makevars.win to support newer MS-MPI paths and 64-bit compilation
+
+* Updated README.md with modern installation instructions
+
+* Dynamic version reporting in package startup message
+
 Changes from Version 0.60-1 to 0.60-2 [27-Jun-2014]
 
 * added timeseries support for all relevant objects (i.e. for a

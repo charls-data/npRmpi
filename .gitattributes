@@ -1,0 +1,4 @@
+*.rds binary
+*.rda binary
+*.RData binary
+*.pdf binary

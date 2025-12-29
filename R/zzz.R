@@ -1,5 +1,10 @@
 .onAttach <- function (lib, pkg) {
-	packageStartupMessage("Nonparametric Kernel Methods for Mixed Datatypes (version 0.60-2) + Rmpi 0.6-5\n[vignette(\"np_faq\",package=\"npRmpi\") provides answers to frequently asked questions]", domain = NULL,  appendLF = TRUE)
+    ver <- utils::packageVersion(pkg)
+    msg <- paste0(
+        "Nonparametric Kernel Methods for Mixed Datatypes (version ", ver, ") + Rmpi 0.6-5\n",
+        "[vignette(\"np_faq\",package=\"npRmpi\") provides answers to frequently asked questions]"
+    )
+    packageStartupMessage(msg, domain = NULL,  appendLF = TRUE)
 
   if(is.null(options('np.messages')$np.messages))
     options(np.messages = TRUE)

@@ -25,8 +25,8 @@ int mpi_errhandler(int errcode)
 
     if (errcode != MPI_SUCCESS) {
 		MPI_Error_string(errcode, errmsg, &errmsglen);
-		error(errmsg);
-	}
+        error("%s", errmsg);
+    }
 	
 	return errcode;
 }
